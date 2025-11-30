@@ -1,0 +1,17 @@
+langchain
+langchain-core
+langchain-community
+pypdf
+pymupdf
+sentence-transformers
+faiss-cpu
+chromadb
+python-dotenv
+typesense
+langgraph
+langchain-ollama
+scikit-learn
+sentence-transformers
+langchain-groq
+rank_bm25
+streamlit 
